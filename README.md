@@ -23,4 +23,4 @@ Use it on your home network: the receiver does not ask for a password.
 
 Download [TruckPad-receiver.zip](https://github.com/Shajedul-Islam-ctg/TruckPad/releases/latest/download/TruckPad-receiver.zip)
 
-Download [TruckPad-v1.1.apk](https://github.com/Shajedul-Islam-ctg/TruckPad/releases/latest/download/TruckPad-v1.1.apk)
+Download [TruckPad-v1.1.apk](https://github.com/Shajedul-Islam-ctg/TruckPad/releases/download/Truckpad-v1.1/TruckPad-v1.1.apk)
