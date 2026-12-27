@@ -20,3 +20,7 @@ Hold ENGINE to start the engine.
 Buttons other than RANGE, SPLIT and AUX LIGHT press ETS2's default keys. If you changed a key in the game, change BUTTONS in truckpad_receiver.py to match. The game window must be focused.
 LIGHTS and WIPERS count key presses. If they get out of step with the game, switch both off in the game, then press SETTINGS > "Game lights and wipers are OFF now".
 Use it on your home network: the receiver does not ask for a password.
+
+Download [TruckPad-receiver.zip](https://github.com/Shajedul-Islam-ctg/TruckPad/releases/latest/download/TruckPad-receiver.zip)
+
+Download [TruckPad-v1.1.apk](https://github.com/Shajedul-Islam-ctg/TruckPad/releases/latest/download/TruckPad-v1.1.apk)
