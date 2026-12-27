@@ -1,7 +1,7 @@
-TruckPad v1.1
+Truckpad-v1.1
 1. PC (once)
-unzip TruckPad-receiver.zip && cd receiver && sh install.sh
-Then start "TruckPad Receiver" from the app menu and leave its window open.
+unzip Truckpad-receiver.zip && cd receiver && sh install.sh
+Then start "Truckpad-Receiver" from the app menu and leave its window open.
 
 2. Phone
 Install TruckPad-v1.1.apk (allow "install unknown apps"). Connect the phone to the same Wi-Fi as the PC, or plug in USB and turn on USB tethering. The top of the app turns green: CONNECTED. If it does not, open SETTINGS > PC address and type an address that the receiver window prints.
