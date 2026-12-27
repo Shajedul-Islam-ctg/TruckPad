@@ -1,6 +1,8 @@
 Truckpad-v1.1
 1. PC (once)
-unzip Truckpad-receiver.zip && cd receiver && sh install.sh
+```bash
+unzip TruckPad-receiver.zip && cd receiver && sh install.sh
+```
 Then start "Truckpad-Receiver" from the app menu and leave its window open.
 
 2. Phone
